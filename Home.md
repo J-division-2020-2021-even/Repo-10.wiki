@@ -8,3 +8,9 @@
 1. Nishanth RN
 1. Pramath
 1. Sachin
+
+## STUDENT INFO
+
+|SL no|Student Name|USN no|
+|-----|------------|------|
+|1|Nishanth RN|01fe20bcs204|
