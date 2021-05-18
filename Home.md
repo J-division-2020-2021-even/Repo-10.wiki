@@ -1,0 +1,10 @@
+# ENGINEERING EXPLORATION
+## GROUP 10
+### Pattern Drawing Bot
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGIOfPwHD3kpUaXCBsSIeUzsTQdzXkmugSNQ&usqp=CAU)
+
+### Group members 
+1. Anshul 
+1. Nishanth RN
+1. Pramath
+1. Sachin
