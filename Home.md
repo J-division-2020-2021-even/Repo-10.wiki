@@ -1,6 +1,5 @@
-# ENGINEERING EXPLORATION
+# PATTERN DRAWING BOT
 ## GROUP 10
-### Pattern Drawing Bot
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGIOfPwHD3kpUaXCBsSIeUzsTQdzXkmugSNQ&usqp=CAU)
 
 ## NEED STATEMENT
