@@ -7,14 +7,13 @@
 
 
 
-### Group members 
-1. Anshul 
-1. Nishanth RN
-1. Pramath
-1. Sachin
-
-## STUDENT INFO
+## GROUP MEMBERS 
+### STUDENT INFO
 
 |SL no|Student Name|USN no|
 |-----|------------|------|
-|1|Nishanth RN|01fe20bcs204|
+|1|Anshul|
+|2|Nishanth RN|01fe20bcs204|
+|3|Pramath|
+|4|Sachin|
+
