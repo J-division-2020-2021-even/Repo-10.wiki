@@ -2,11 +2,6 @@
 ## GROUP 10
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGIOfPwHD3kpUaXCBsSIeUzsTQdzXkmugSNQ&usqp=CAU)
 
-## NEED STATEMENT
-
-
-
-
 
 ## GROUP MEMBERS 
 ### STUDENT INFO
