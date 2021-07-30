@@ -1,4 +1,4 @@
-# 4a) Sub-system wise 3-D modelling
+# 4a. Sub-system wise 3-D modelling
 ## 4a.1 Input section
 ### Display
 ![](https://github.com/J-division-2020-2021-even/Repo-10/blob/main/Flowchart1/dismodfin.jfif)
